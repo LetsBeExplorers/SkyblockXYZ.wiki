@@ -189,6 +189,6 @@ Resetting an island permanently deletes the current island, including all builds
 
 Island ownership can be transferred to another player using `/is team setowner <player>`. A transfer changes who the island owner is but does not split or duplicate the island.
 
-An abandoned island is an island that is no longer actively used. Depending on server rules, abandoned islands may lose public access or be cleaned up over time. Leaving or abandoning an island removes your membership and access to that island.
+Islands abandoned for more than a month are subject to removal by staff. 
 
 These options exist to give players flexibility, but they are intended to be used intentionally and with care.
