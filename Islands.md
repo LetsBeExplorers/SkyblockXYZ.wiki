@@ -136,7 +136,7 @@ Most island permission issues are caused by settings, not bugs.
 
 ## Teams and Island Chat
 
-Island teams allow multiple players to share a single island. Teams are optional and managed entirely by the island owner.
+Island teams allow multiple players to share a single island. Teams are optional and managed entirely by the island owner. Island upgrades and limits apply to the **entire island** and are based on the **island owner**, even on team islands. Team members do not inherit the owner’s ranks or perks.
 
 ### Inviting and managing players
 
@@ -158,12 +158,6 @@ Coop access:
 - Grants elevated permissions temporarily
 - Ends when the island owner logs out
 - Does not add the player to the island team
-
-### Team notes
-
-- Island upgrades and limits apply to the **entire island**
-- Limits are based on the **island owner**, even on team islands
-- Team members do not inherit the owner’s ranks or perks
 
 ## Island Bank
 
