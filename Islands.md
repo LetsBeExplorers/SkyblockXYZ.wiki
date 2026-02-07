@@ -2,7 +2,7 @@ Your island is your home base in Skyblock XYZ. It’s where you build farms, set
 
 You can open the full island menu at any time using `/ism`. This menu provides quick access to most island features, including settings, team management, upgrades, and useful island commands.
 
-## 1. Island Creation and Types
+## Island Creation and Types
 
 Players can create an island using `/is create`. This command generates a new island and assigns you as the island owner.
 
@@ -18,7 +18,7 @@ Choose an island type based on preference or theme. If you are unsure, **Classic
 
 Changing your island type later requires resetting your island.
 
-## 2. Island Levels and Island Top
+## Island Levels and Island Top
 
 Island level represents your island’s overall progression and is based on what you have built on your island. It is used to track progression and unlock island-related features, including **biomes**.
 
@@ -32,7 +32,7 @@ Island level represents your island’s overall progression and is based on what
 
 Island Top ranks islands by island level and can be viewed using `/is top`. Only islands belonging to players who have **not entered Prestige** are eligible for Island Top rankings.
 
-## 3. Island Biomes
+## Island Biomes
 
 Island biomes control the visual environment of your island, including grass color and overall appearance.
 
@@ -42,7 +42,7 @@ Biome changes affect natural mob spawning and environmental behavior tied to the
 
 Biome changes can be applied to the entire island or to specific areas, such as selected chunks or a defined range. This can be done through the island menu or directly with commands for more precise control (for example, `/is biomes set <biome> RANGE 2`).
 
-## 4. Island Upgrades and Limits
+## Island Upgrades and Limits
 
 Island upgrades and limits control how many automation-related blocks and systems your island can use. These limits exist to maintain server performance and fairness.
 
@@ -79,7 +79,7 @@ If your island limits appear incorrect:
 
 Hitting a limit will prevent additional placement. Removing hoppers, hopper minecarts, or spawners immediately frees space. All limits are enforced per island and determined by the **island owner**.
 
-## 5. Island Settings and Permissions
+## Island Settings and Permissions
 
 Island behavior is controlled through the **Island Settings** menu. This system is powerful and flexible, but can be confusing if you do not understand how it is structured.
 
@@ -134,7 +134,7 @@ If something on your island is not working as expected:
 
 Most island permission issues are caused by settings, not bugs.
 
-## 6. Teams and Island Chat
+## Teams and Island Chat
 
 Island teams allow multiple players to share a single island. Teams are optional and managed entirely by the island owner.
 
@@ -165,14 +165,14 @@ Coop access:
 - Limits are based on the **island owner**, even on team islands
 - Team members do not inherit the owner’s ranks or perks
 
-## 7. Island Bank
+## Island Bank
 
 The island bank stores money shared between all island members. All island members can deposit and withdraw money from the island bank.
 
 To deposit money into the island bank, use `/is bank deposit <amount>`.  
 To withdraw money from the island bank, use `/is bank withdraw <amount>`.
 
-## 8. Homes, Warps and Travel
+## Homes, Warps and Travel
 
 Each player has a default of **1 home**, which can be set on their island. The number of homes you can set increases with your rank.
 
@@ -187,7 +187,7 @@ Public island warps can be viewed using `/is warps`, and you can visit a specifi
 
 Visiting an island does not grant build or interaction permissions unless explicitly allowed.
 
-## 9. Island Resets, Transfers and Abandoned Islands
+## Island Resets, Transfers and Abandoned Islands
 
 Island resets, transfers, and abandonment are permanent actions and should be used carefully.
 
