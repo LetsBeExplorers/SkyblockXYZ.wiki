@@ -1,5 +1,5 @@
 ## Welcome to Skyblock XYZ
-Welcome to Skyblock XYZ. This wiki is a shared reference for how the server works, from creating your island to understanding progression systems like generators, quests, and prestige.
+This wiki is a shared reference for how the server works, from creating your island to understanding progression systems like generators, quests, and prestige.
 
 Skyblock XYZ is designed around long-term progression. Many features unlock as you play, and learning how systems connect will help you progress smoothly and avoid common early mistakes.
 
