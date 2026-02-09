@@ -31,17 +31,11 @@ Changing your island type later requires resetting your island.
 
 ## Island Levels and Island Top
 
-Island level represents your island’s overall progression and is based on what you have built on your island. It is used to track progression and unlock island-related features, including biomes.
+Island level represents your island’s overall progression and is based on what has been built on the island. Island level is used to unlock island-related features, such as biomes.
 
-### Island level commands
+You can view or recalculate your island level using `/is level`. To see how blocks and items contribute to island level, use `/is value`, or `/is value hand` to check the value of the item you are holding.
 
-- `/is level` – Calculates and displays your current island level. This command can also be used to recalculate your level if it appears incorrect.
-- `/is value` – Opens a searchable menu showing the point values of blocks and items that contribute to island level.
-- `/is value hand` – Displays the island level value of the item you are currently holding.
-
-### Island Top
-
-Island Top ranks islands by island level and can be viewed using `/is top`. Only islands belonging to players who have not entered Prestige are eligible for Island Top rankings.
+Island Top ranks islands by island level and can be viewed using `/is top`.
 
 ## Island Biomes
 
