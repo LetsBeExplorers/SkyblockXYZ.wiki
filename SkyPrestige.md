@@ -2,6 +2,16 @@ SkyPrestige is Skyblock XYZ’s long-term island progression system. Instead of 
 
 Prestige is optional, but designed for players who enjoy grinding, optimization, and mastering the game over multiple runs.
 
+## Contents
+- [What Prestige Is and Why It Matters](#what-prestige-is-and-why-it-matters)
+- [Prestige Points and How to Earn Them](#prestige-points-and-how-to-earn-them)
+- [What Resets and What You Keep](#what-resets-and-what-you-keep)
+- [Prestige Rewards and Unlocks](#prestige-rewards-and-unlocks)
+- [Blueprints and Late-Game Perks](#blueprints-and-late-game-perks)
+- [Prestige Vault and Point Exchange](#prestige-vault-and-point-exchange)
+- [How to Prestige](#how-to-prestige)
+- [Prestige Opt-Out and Leaderboards](#prestige-opt-out-and-leaderboards)
+
 ## What Prestige Is and Why It Matters
 
 Prestige is the system used to continue progression after an island reaches its normal limits.
