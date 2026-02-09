@@ -1,24 +1,10 @@
 # Skyblock XYZ Wiki
 
 ## Getting Started
-- [[Welcome to Skyblock XYZ]]
-- [[Server Rules and Expectations]]
-- [[New Player Information]]
-- [[How to Start Your Island]]
-- [[Core Commands for New Players]]
-- [[Chat, Ranks and Voting]]
-- [[Whats Next]]
+- [[Getting Started]]
 
 ## Islands
-- [[Island Creation and Types]]
-- [[Island Levels and Island Top]]
-- [[Island Biomes]]
-- [[Island Upgrades and Limits]]
-- [[Island Settings and Permissions]]
-- [[Teams and Island Chat]]
-- [[Island Bank]]
-- [[Homes, Warps and Travel]]
-- [[Island Resets and Transfers]]
+- [[Islands]]
 
 ## Core Systems
 - [[SkyPrestige]]
@@ -27,61 +13,32 @@
 - [[SkyEnchants]]
 
 ## Ranks and Permissions
-- [[Ranks Overview]]
-- [[In-Game vs Buyable Ranks]]
-- [[Rank Perks and Stacking]]
-- [[Common Rank Questions]]
+- [[Ranks and Permissions]]
 
 ## Spawning and Stacking
-- [[Spawning and Stacking Overview]]
-- [[Mob Spawning Requirements]]
-- [[Stacking Behavior and Limits]]
+- [[Spawning and Stacking Systems]]
 
 ## Fishing
-- [[Fishing Overview]]
-- [[Fish Types and Values]]
-- [[Fishing Gear and Enchants]]
-- [[Fishing Tournaments]]
+- [[Fishing]]
 
 ## Economy and Markets
-- [[Server Currency]]
-- [[Server Shop]]
-- [[Player Trading and Auctions]]
-- [[Black Market and Villager Market]]
-- [[Sell Wands]]
-- [[Economy Philosophy]]
+- [[Economy and Markets]]
 
 ## Rewards and Crates
-- [[Voting Overview]]
-- [[Voting Rewards]]
-- [[Crates and Keys]]
-- [[Server Events]]
-- [[Claiming Rewards]]
+- [[Rewards, Voting and Crates]]
 
 ## Custom Items and Cosmetics
-- [[Skytools]]
-- [[Custom Armor and Weapons]]
-- [[Custom Mobs]]
-- [[Pets]]
-- [[Cosmetics and Tags]]
+- [[Custom Items, Pets and Cosmetics]]
 
 ## Quests
-- [[Quest Overview]]
-- [[Quest Categories]]
-- [[Quest Rewards]]
-- [[Limited-Time Quests]]
+- [[Quests]]
 
-## Commands Reference
-- [[Commands Overview]]
+## Commands
+- [[Commands Reference]]
 
-## Moderation and Fair Play
-- [[Fair Play Overview]]
-- [[Automation and Alt Accounts]]
-- [[Exploits vs Intended Mechanics]]
-- [[Punishments and Appeals]]
+## Moderation
+- [[Moderation and Fair Play]]
 
 ## FAQ and Support
-- [[Frequently Asked Questions]]
-- [[Common Issues]]
-- [[Bug Reports and Feedback]]
+- [[FAQ and Common Issues]]
 - [[Community and Support]]
