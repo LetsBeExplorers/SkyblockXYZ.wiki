@@ -2,6 +2,17 @@ Your island is your home base in Skyblock XYZ. It’s where you build farms, set
 
 You can open the full island menu at any time using `/ism`. This menu provides quick access to most island features, including settings, team management, upgrades, and useful island commands.
 
+## Contents
+- [Island Creation and Types](#island-creation-and-types)
+- [Island Levels and Island Top](#island-levels-and-island-top)
+- [Island Biomes](#island-biomes)
+- [Island Upgrades and Limits](#island-upgrades-and-limits)
+- [Island Settings and Permissions](#island-settings-and-permissions)
+- [Teams and Island Chat](#teams-and-island-chat)
+- [Island Bank](#island-bank)
+- [Homes, Warps and Travel](#homes-warps-and-travel)
+- [Island Resets, Transfers and Abandoned Islands](#island-resets-transfers-and-abandoned-islands)
+
 ## Island Creation and Types
 
 Players can create an island using `/is create`. This command generates a new island and assigns you as the island owner.
