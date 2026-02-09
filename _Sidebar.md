@@ -1,7 +1,7 @@
 # Skyblock XYZ Wiki
 
 ## Getting Started
-- [[Getting Started]]
+- [[Home]]
 
 ## Islands
 - [[Islands]]
