@@ -1,9 +1,16 @@
-## Welcome to Skyblock XYZ
 This wiki is a shared reference for how the server works, from creating your island to understanding progression systems like generators, quests, and prestige.
 
 Skyblock XYZ is designed around long-term progression. Many features unlock as you play, and learning how systems connect will help you progress smoothly and avoid common early mistakes.
 
 This page covers the basics to get you started and points you toward other parts of the wiki as you explore the server.
+
+## Contents
+- [Server Rules and Expectations](#server-rules-and-expectations)
+- [New Player Information](#new-player-information-read-this-first)
+- [How to Start Your Island](#how-to-start-your-island-is)
+- [Core Commands for New Players](#core-commands-for-new-players)
+- [Chat, Ranks and Voting](#chat-ranks-and-voting-quick-overview)
+- [What’s Next](#whats-next)
 
 ## Server Rules and Expectations
 All players are expected to follow the server rules at all times.
