@@ -12,8 +12,8 @@
 - [[SkyHoppers]]
 - [[SkyEnchants]]
 
-## Ranks and Permissions
-- [[Ranks and Permissions]]
+## Ranks
+- [[Ranks]]
 
 ## Spawning and Stacking
 - [[Spawning and Stacking Systems]]
